@@ -18,6 +18,7 @@
 #include "Chat.h"
 #include "Common.h"
 #include "Config.h"
+#include "DatabaseEnv.h"
 #include "ScriptedGossip.h"
 #include "ScriptMgr.h"
 #include "Player.h"
